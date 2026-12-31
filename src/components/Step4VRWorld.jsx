@@ -775,7 +775,7 @@ export default function Step4VRWorld({
         ))}
 
         {/* Centerpiece Celestial Astrolabe Golden Star Portal (open back-right sky, zero card overlap) */}
-        <a-entity position="3.4 3.8 4.6" rotation="0 -142 0">
+        <a-entity position="3.4 5.2 4.6" rotation="0 -142 0">
           {/* Generous invisible hitbox (depthWrite: false & colorWrite: false so it never clips the banner) */}
           <a-sphere
             class="clickable"

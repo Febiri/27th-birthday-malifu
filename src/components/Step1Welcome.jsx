@@ -89,7 +89,7 @@ export default function Step1Welcome({ onUnlockNext }) {
             className="relative flex h-28 w-28 items-center justify-center overflow-hidden rounded-full border-2 border-[#F4C464]/65 bg-gradient-to-br from-[#261C5A] via-[#140F33] to-[#2F1636]"
           >
             <img
-              src="/icons/icon-192.png"
+              src="/icons/apple-touch-icon.png"
               alt={BIRTHDAY_CONFIG.recipientFullName}
               className="h-full w-full object-cover"
             />

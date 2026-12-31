@@ -1,7 +1,7 @@
-# Design Architecture Specification — 27th Birthday PWA (Matilda Koduah Edition)
+# Design Architecture Specification — 27th Birthday PWA (Malefu Khasake Edition)
 
 ## 1. Product Vision & Personalization
-A bespoke, private native-feeling Progressive Web App built for **Matilda Koduah** on her 27th birthday. Crafted with the polish of an intimate luxury keepsake and engineered with high-craft mobile motion, procedural WebVR graphics, and a live Web Audio prayer studio.
+A bespoke, private native-feeling Progressive Web App built for **Malefu Khasake** on her 27th birthday. Crafted with the polish of an intimate luxury keepsake and engineered with high-craft mobile motion, procedural WebVR graphics, and a live Web Audio prayer studio.
 
 ## 2. Color Palette (High-Contrast Dark Luxury)
 - **Primary Brand Color (Champagne Gold):** `#F4C464` (Highlight: `#FFE29A`, Glow: `rgba(244, 196, 100, 0.30)`)
@@ -23,4 +23,4 @@ A bespoke, private native-feeling Progressive Web App built for **Matilda Koduah
 ## 4. Key Upgrades
 - **Pro WebVR Sanctuary (`Step4VRWorld`):** Procedural equirectangular twilight aurora sky dome, reflective starlit sanctuary dais, Three.js additive-blended stardust firefly field, multi-part glowing sky lanterns with sinusoidal drift, **1024×640 HD Canvas-textured glassmorphic love-note shrines** (zero blurry low-res plane text), and a multi-ring **Celestial Astrolabe Golden Star** portal.
 - **Built-in Boyfriend Prayer Studio (`Step5AudioPrayer` + `audioManager`):** Supports dropping `/public/audio/prayer-voice-note.mp3` AND provides a discreet Creator Studio recorder (`MediaRecorder` + live waveform + instant playback in Step 5 + one-click `.wav` download) so he can record his real prayer effortlessly.
-- **Matilda Koduah Tailored UX:** Personalized copy, artisanal cake shading, brushed-gold scratch cards, and mobile-first `48px+` touch targets with zero horizontal overflow.
+- **Malefu Khasake Tailored UX:** Personalized copy, artisanal cake shading, brushed-gold scratch cards, and mobile-first `48px+` touch targets with zero horizontal overflow.

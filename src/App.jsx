@@ -5,6 +5,7 @@ import Step1Welcome from './components/Step1Welcome';
 import Step2MindGame from './components/Step2MindGame';
 import Step3Celebration from './components/Step3Celebration';
 import Step5AudioPrayer from './components/Step5AudioPrayer';
+import Step6LoveLetter from './components/Step6LoveLetter';
 import Step6Finale from './components/Step6Finale';
 import { loadPipelineState, savePipelineState } from './utils/storage';
 import { audioManager } from './utils/audioManager';
@@ -21,10 +22,10 @@ export default function App() {
   const advanceToStep = (nextStep) => {
     setPipeline((prev) => {
       const unlocked = Math.max(prev.unlockedStep, nextStep);
-      const completed = prev.completed || nextStep >= 6;
+      const completed = prev.completed || nextStep >= 7;
       return {
         ...prev,
-        unlockedStep: completed ? 6 : unlocked,
+        unlockedStep: completed ? 7 : unlocked,
         currentStep: nextStep,
         completed,
       };
@@ -46,7 +47,7 @@ export default function App() {
     audioManager.stopAll();
     setPipeline((prev) => ({
       ...prev,
-      currentStep: 6,
+      currentStep: 7,
     }));
   };
 
@@ -119,8 +120,17 @@ export default function App() {
         )}
 
         {step === 6 && (
-          <Step6Finale
+          <Step6LoveLetter
             key="step-6"
+            onUnlockFinale={() => advanceToStep(7)}
+            keepForeverMode={pipeline.completed}
+            onReturnKeepForever={returnToKeepForever}
+          />
+        )}
+
+        {step === 7 && (
+          <Step6Finale
+            key="step-7"
             revealedPromises={pipeline.revealedPromises}
             onRevealPromise={handleRevealPromise}
             onJumpToStep={jumpInKeepForever}

@@ -154,7 +154,7 @@ function ScratchPromiseCard({ promise, revealed, onReveal }) {
 }
 
 /**
- * Interactive "27 Reasons I Love Matilda" Keepsake Card Deck.
+ * Interactive "27 Reasons I Love Malefu" Keepsake Card Deck.
  */
 function ReasonsDeck() {
   const reasons = BIRTHDAY_CONFIG.finale.reasons27;
@@ -293,7 +293,7 @@ export default function Step6Finale({
           </div>
         </div>
 
-        {/* 27 Reasons I Love Matilda Deck */}
+        {/* 27 Reasons I Love Malefu Deck */}
         <ReasonsDeck />
 
         {/* Keep Forever Replay Menu */}

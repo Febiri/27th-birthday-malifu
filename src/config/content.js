@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * MATILDA KODUAH · 27TH BIRTHDAY — CENTRAL CONTENT CONFIG
+ * MALEFU KHASAKE · 27TH BIRTHDAY — CENTRAL CONTENT CONFIG
  * ============================================================================
  * Customize any message, quiz question, VR sky note, VR photo memory,
  * prayer captions, promise cards, or the 27 reasons deck right here.
@@ -8,24 +8,24 @@
  */
 
 export const BIRTHDAY_CONFIG = {
-  recipientName: 'Matilda',
-  recipientFullName: 'Matilda Koduah',
+  recipientName: 'Malefu',
+  recipientFullName: 'Malefu Khasake',
   monogram: 'MK',
   age: 27,
 
   welcome: {
-    eyebrow: 'Private Edition · For Matilda Koduah',
-    title: 'Happy 27th Birthday, Matilda',
+    eyebrow: 'Private Edition · For Malefu Khasake · Moratuoa oa ka',
+    title: 'Letsatsi le Monate la Tsoalo, Malefu',
     subtitle:
       'I built a private little universe just for you. No rushing, no skipping ahead—every step unlocks the next surprise.',
-    gatekeeperButton: 'Confirm Identity: I am Matilda, the Birthday Queen',
+    gatekeeperButton: 'Confirm Identity: I am Malefu, the Birthday Queen',
   },
 
   questions: [
     {
       id: 1,
       question:
-        'Identity check first: How dangerously gorgeous and unforgettable is Matilda Koduah as she steps into 27?',
+        'Identity check first: How dangerously gorgeous and unforgettable is Malefu Khasake as she steps into 27?',
       options: [
         'Mildly cute on a good day',
         '10/10 Main Character & Certified Queen',
@@ -34,7 +34,7 @@ export const BIRTHDAY_CONFIG = {
       ],
       correctIndex: 1,
       wrongMessage:
-        'Nice try with the humility, Matilda! False modesty is illegal on your 27th birthday. Straight back to Question 1!',
+        'Nice try with the humility, Malefu! False modesty is illegal on your 27th birthday. Straight back to Question 1!',
     },
     {
       id: 2,
@@ -53,7 +53,7 @@ export const BIRTHDAY_CONFIG = {
     {
       id: 3,
       question:
-        'Official tech-boyfriend math check: Turning 27 means Matilda is now:',
+        'Official tech-boyfriend math check: Turning 27 means Malefu is now:',
       options: [
         'Ready for a rocking chair',
         '21 with 6 iconic years of glow, grace & wisdom',
@@ -81,7 +81,7 @@ export const BIRTHDAY_CONFIG = {
   ],
 
   celebration: {
-    title: 'Make a Wish, Matilda',
+    title: 'Make a Wish, Moratuoa (Malefu)',
     subtitle:
       'Blow gently into your phone mic—or tap each flickering flame—to blow out your 27th candles.',
     candleCount: 5,
@@ -98,7 +98,7 @@ export const BIRTHDAY_CONFIG = {
         position: '0 1.95 -6.4',
         rotation: '0 0 0',
         tag: 'CHAPTER 27',
-        title: 'Dear Matilda',
+        title: 'Dear Malefu',
         body: 'May year twenty-seven feel softer, brighter, and kinder to your heart than any year before.',
       },
       {
@@ -122,39 +122,60 @@ export const BIRTHDAY_CONFIG = {
         position: '-5.6 1.95 0.4',
         rotation: '0 94 0',
         tag: 'ALWAYS YOURS',
-        title: 'Matilda Koduah',
+        title: 'Malefu Khasake',
         body: 'Today and every tomorrow, you never walk alone. My prayers and heart are always with you.',
       },
     ],
-    // 3 Floating Framed Photo Memories placed between the 4 cards (zero overlap!)
+    // 6 Floating Framed Memories (5 photos + 1 video) placed around the room with zero overlap
     memories: [
       {
         id: 'mem-1',
         src: '/photos/memory-1.png',
-        position: '3.9 2.05 -4.4',
-        rotation: '0 -40 0',
+        position: '4.2 2.05 -4.4',
+        rotation: '0 -42 0',
         caption: 'Step by Step Together',
       },
       {
         id: 'mem-2',
         src: '/photos/memory-2.png',
-        position: '-4.2 2.1 -4.2',
+        position: '-4.2 2.1 -4.4',
         rotation: '0 42 0',
         caption: 'Us, Worth Celebrating',
       },
       {
         id: 'mem-3',
         src: '/photos/memory-3.png',
-        position: '-0.1 2.1 6.6',
-        rotation: '0 180 0',
+        position: '4.4 2.05 4.2',
+        rotation: '0 -138 0',
         caption: 'Stunning at Twenty-Seven',
+      },
+      {
+        id: 'mem-4',
+        src: '/photos/memory-4.mp4',
+        position: '-4.4 2.1 4.2',
+        rotation: '0 138 0',
+        caption: 'My Favorite Moment',
+      },
+      {
+        id: 'mem-5',
+        src: '/photos/memory-5.png',
+        position: '2.4 3.4 -5.8',
+        rotation: '12 -22 0',
+        caption: 'Moratuoa oa ka',
+      },
+      {
+        id: 'mem-6',
+        src: '/photos/memory-6.png',
+        position: '-2.4 3.4 -5.8',
+        rotation: '12 22 0',
+        caption: 'Pelo ea ka',
       },
     ],
   },
 
   prayer: {
     eyebrow: 'Step 5 · Spoken Over You',
-    title: 'My 27th Birthday Prayer for Matilda',
+    title: 'My 27th Birthday Prayer for Malefu',
     subtitle:
       'Hold your phone close, press play, and receive every word I prayed over your 27th year.',
     playButtonLabel: 'Play My Prayer for You',
@@ -165,11 +186,12 @@ export const BIRTHDAY_CONFIG = {
       'May every closed door make way for grace bigger than you imagined.',
       'May your heart always feel deeply cherished, protected, and celebrated.',
       'May this year crown all your quiet hard work with unmistakable favor.',
+      'Molimo a u hlohonolofatse, pelo ea ka.',
     ],
   },
 
   finale: {
-    eyebrow: 'Happy 27th Birthday, Matilda Koduah',
+    eyebrow: 'Happy 27th Birthday, Malefu Khasake · Ke u rata haholo',
     title: 'To Your Brightest Chapter Yet',
     message:
       'Thank you for walking through every little surprise I built for you. Keep this app on your phone whenever you want to blow out your candles, step back beneath our aurora sky, or hear my prayer over your life again.',
@@ -198,7 +220,7 @@ export const BIRTHDAY_CONFIG = {
           'Random voice prayers, thoughtful dates, and me cheering louder than anyone else for every dream you chase this year.',
       },
     ],
-    reasonsHeading: '27 Reasons I Love Matilda',
+    reasonsHeading: '27 Reasons I Love Malefu',
     reasons27: [
       'The warmth in your smile the moment you feel genuinely happy.',
       'How effortlessly kind you are, even when nobody is watching.',
@@ -226,7 +248,7 @@ export const BIRTHDAY_CONFIG = {
       'The glow you carry into year twenty-seven.',
       'Every inside joke only the two of us understand.',
       'How proud I am to call you mine.',
-      'Because there is genuinely nobody else like Matilda Koduah.',
+      'Because there is genuinely nobody else like Malefu Khasake.',
     ],
   },
 

@@ -119,7 +119,17 @@ function registerVRComponents() {
         this.mesh = new THREE.Mesh(geo, mat);
         this.el.setObject3D('mesh', this.mesh);
       },
+      tick() {
+        if (this._video && this._video.readyState >= 2 && this._paintFrame) {
+          this._paintFrame(this._video, this._video.videoWidth, this._video.videoHeight);
+        }
+      },
       remove() {
+        if (this._video) {
+          this._video.pause();
+          this._video.src = '';
+          this._video = null;
+        }
         if (this.mesh) {
           this.mesh.geometry.dispose();
           this.mesh.material.map?.dispose();
@@ -328,7 +338,17 @@ function registerVRComponents() {
         this.mesh = new THREE.Mesh(geo, mat);
         this.el.setObject3D('mesh', this.mesh);
       },
+      tick() {
+        if (this._video && this._video.readyState >= 2 && this._paintFrame) {
+          this._paintFrame(this._video, this._video.videoWidth, this._video.videoHeight);
+        }
+      },
       remove() {
+        if (this._video) {
+          this._video.pause();
+          this._video.src = '';
+          this._video = null;
+        }
         if (this.mesh) {
           this.mesh.geometry.dispose();
           this.mesh.material.map?.dispose();
@@ -354,7 +374,7 @@ function registerVRComponents() {
         const tex = new THREE.CanvasTexture(canvas);
         tex.colorSpace = THREE.SRGBColorSpace;
 
-        const paintFrame = (img) => {
+        const paintFrame = (media, mw, mh) => {
           ctx.clearRect(0, 0, 768, 920);
           roundRectPath(ctx, 18, 18, 732, 884, 38);
           const bg = ctx.createLinearGradient(18, 18, 750, 902);
@@ -367,15 +387,15 @@ function registerVRComponents() {
           ctx.strokeStyle = 'rgba(244, 196, 100, 0.82)';
           ctx.stroke();
 
-          // Exact 1:1 square photo viewport so zero pixels are cropped from uploaded square photos
+          // Exact 1:1 square photo/video viewport so zero pixels are cropped
           ctx.save();
           roundRectPath(ctx, 56, 56, 656, 656, 22);
           ctx.clip();
-          if (img) {
-            const scale = Math.max(656 / img.width, 656 / img.height);
-            const dw = img.width * scale;
-            const dh = img.height * scale;
-            ctx.drawImage(img, 56 + (656 - dw) / 2, 56 + (656 - dh) / 2, dw, dh);
+          if (media && mw > 0 && mh > 0) {
+            const scale = Math.max(656 / mw, 656 / mh);
+            const dw = mw * scale;
+            const dh = mh * scale;
+            ctx.drawImage(media, 56 + (656 - dw) / 2, 56 + (656 - dh) / 2, dw, dh);
           } else {
             const fallbackGrad = ctx.createLinearGradient(56, 56, 712, 712);
             fallbackGrad.addColorStop(0, '#362163');
@@ -401,12 +421,24 @@ function registerVRComponents() {
           tex.needsUpdate = true;
         };
 
-        paintFrame(null);
+        paintFrame(null, 0, 0);
 
-        if (this.data.src) {
+        const isVideo = /\.(mp4|webm|mov)(\?.*)?$/i.test(this.data.src || '');
+        if (this.data.src && isVideo) {
+          const video = document.createElement('video');
+          video.crossOrigin = 'anonymous';
+          video.loop = true;
+          video.muted = true;
+          video.playsInline = true;
+          video.autoplay = true;
+          video.src = this.data.src;
+          video.play().catch(() => {});
+          this._video = video;
+          this._paintFrame = paintFrame;
+        } else if (this.data.src) {
           const img = new Image();
           img.crossOrigin = 'anonymous';
-          img.onload = () => paintFrame(img);
+          img.onload = () => paintFrame(img, img.width, img.height);
           img.src = this.data.src;
         }
 
@@ -419,7 +451,17 @@ function registerVRComponents() {
         this.mesh = new THREE.Mesh(geo, mat);
         this.el.setObject3D('mesh', this.mesh);
       },
+      tick() {
+        if (this._video && this._video.readyState >= 2 && this._paintFrame) {
+          this._paintFrame(this._video, this._video.videoWidth, this._video.videoHeight);
+        }
+      },
       remove() {
+        if (this._video) {
+          this._video.pause();
+          this._video.src = '';
+          this._video = null;
+        }
         if (this.mesh) {
           this.mesh.geometry.dispose();
           this.mesh.material.map?.dispose();
@@ -463,7 +505,17 @@ function registerVRComponents() {
         this.mesh = new THREE.Mesh(geo, mat);
         this.el.setObject3D('mesh', this.mesh);
       },
+      tick() {
+        if (this._video && this._video.readyState >= 2 && this._paintFrame) {
+          this._paintFrame(this._video, this._video.videoWidth, this._video.videoHeight);
+        }
+      },
       remove() {
+        if (this._video) {
+          this._video.pause();
+          this._video.src = '';
+          this._video = null;
+        }
         if (this.mesh) {
           this.mesh.geometry.dispose();
           this.mesh.material.map?.dispose();
